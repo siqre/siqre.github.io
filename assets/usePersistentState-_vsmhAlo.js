@@ -1,0 +1,1 @@
+import{r as s}from"./motion-DhVdfgsm.js";function c(e,r){const[a,n]=s.useState(()=>{try{const t=window.sessionStorage.getItem(e);if(t!==null)return JSON.parse(t)}catch{}return r}),o=s.useCallback(t=>{n(t);try{window.sessionStorage.setItem(e,JSON.stringify(t))}catch{}},[e]);return[a,o]}export{c as u};

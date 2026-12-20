@@ -1,0 +1,1 @@
+import{r as o,j as i}from"./motion-DhVdfgsm.js";import{e as p,f as a,g as l}from"./index-GDrr3C-M.js";function n({children:t,className:e,...r}){const s=o.useRef(null);return p(s),a(s),l(s),i.jsx("div",{ref:s,className:`spotlight-card ripple-host overflow-hidden ${e??""}`,...r,children:t})}export{n as S};
