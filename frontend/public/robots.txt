@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://siqre.dev/sitemap.xml

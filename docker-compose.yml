@@ -1,0 +1,19 @@
+services:
+  siqre:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: siqre
+    ports:
+      - "8000:8000"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      TRUST_PROXY: "false"
+    volumes:
+      - siqre-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  siqre-data:
